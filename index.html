@@ -87,6 +87,38 @@
       flex: none;
     }
 
+    .language-switcher {
+      display: inline-flex;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--panel);
+    }
+
+    .language-switcher a,
+    .language-switcher span {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 38px;
+      padding: 0 12px;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 650;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .language-switcher span + a,
+    .language-switcher a + span {
+      border-left: 1px solid var(--line);
+    }
+
+    .language-switcher [aria-current="page"] {
+      background: var(--orange);
+      color: #fff;
+    }
+
     .button {
       display: inline-flex;
       align-items: center;
@@ -110,7 +142,9 @@
     }
 
     .button:hover,
-    .button:focus-visible {
+    .button:focus-visible,
+    .language-switcher a:hover,
+    .language-switcher a:focus-visible {
       border-color: var(--blue);
       outline: none;
     }
@@ -162,6 +196,10 @@
         padding-inline: 10px;
       }
 
+      .language-switcher {
+        grid-column: 1 / -1;
+      }
+
       .viewer {
         padding: 10px;
       }
@@ -181,7 +219,11 @@
       <p class="summary">从安装到实战案例的全链路使用指南</p>
       <p class="reader-note">下方为轻量预览；打开或下载按钮会使用高清原版 PDF。</p>
     </div>
-    <nav class="actions" aria-label="阅读操作">
+    <nav class="actions" aria-label="阅读和语言操作">
+      <div class="language-switcher" aria-label="语言">
+        <span aria-current="page">中文</span>
+        <a href="./en.html" hreflang="en">English</a>
+      </div>
       <a class="button primary" href="./Codex橙皮书.pdf" target="_blank" rel="noopener">打开 PDF</a>
       <a class="button" href="./Codex橙皮书.pdf" download="Codex橙皮书.pdf">下载 PDF</a>
     </nav>
