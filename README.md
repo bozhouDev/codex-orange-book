@@ -2,6 +2,11 @@
 
 > 一本写给开发者、独立开发者和 AI 工具重度用户的 Codex 非官方开源指南。
 
+## 语言 / Language
+
+- [中文](./README.md)
+- [English](./README.en.md)
+
 作者 X/Twitter：
 
 - [@Vinkyu567](https://x.com/Vinkyu567)
@@ -16,7 +21,9 @@
 ## 阅读入口
 
 - [在线阅读](https://vink567.github.io/codex-orange-book/)
+- [English reader](https://vink567.github.io/codex-orange-book/en.html)
 - [完整 Markdown 原稿](./Codex橙皮书.md)
+- [English Markdown](./CodexOrangeBook.en.md)
 - [下载 PDF](https://raw.githubusercontent.com/Vink567/codex-orange-book/main/Codex%E6%A9%99%E7%9A%AE%E4%B9%A6.pdf)
 - [预览 PDF](./Codex橙皮书.preview.pdf)
 
@@ -34,9 +41,11 @@
 ```text
 .
 ├── Codex橙皮书.md              # 完整 Markdown 正文
+├── CodexOrangeBook.en.md       # 英文 Markdown 版本
 ├── Codex橙皮书.pdf             # 完整 PDF
 ├── Codex橙皮书.preview.pdf     # 便于 GitHub 预览的 PDF
 ├── index.html                  # 在线阅读入口
+├── en.html                     # 英文在线阅读入口
 ├── book.html                   # 在线阅读正文页面
 ├── cover.html                  # 封面页面
 ├── assets/images/              # 正文配图
