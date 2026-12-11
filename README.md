@@ -53,3 +53,30 @@ Codex 更新很快，安装方式、模型名称、额度、入口位置和命�
 ## License
 
 本项目采用 [MIT License](./LICENSE) 开源。
+
+## 赞助支持 · Sponsor
+
+<p>
+  <a href="https://www.runninghub.ai/call-api?source=github" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/sponsors/runninghub-logo-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/sponsors/runninghub-logo-light.svg">
+      <img alt="RunningHub API" src="./assets/sponsors/runninghub-logo-light.svg" width="240">
+    </picture>
+  </a>
+</p>
+
+**RUNNINGHUB API** — Access **400+ leading AI models** via API (Seedance, Kling, MiniMax, Nano Banana, Veo, and more) at highly competitive prices. High-Concurrency Support · Free API Testing · End-to-End Encryption.
+
+👉 [**Test the API for Free →**](https://www.runninghub.ai/call-api?source=github)
+
+- **Seedance 满血版 API 接入全网骨折价**，在线工具低至 **0.21 元/秒**，节省 **60%-80%** 成本！
+- 超稳定高并发高折扣，随用随充按需弹性付费，不捆绑不排队不抽卡
+- 无限画布、ComfyUI、Agent 等在线工具从剧本到成片全链路制作
+- 一站式接入 LLM API、多模态 API、工作流 API、AI 应用
+- **400+ 主流模型**（支持国际版权限），**8000+ 版本**任选
+- 数千家企业信赖，**500 万** C 端月活验证
+
+RunningHub 折扣获取与免费测试联系：`zhenyuedong@haima.me`
+
+> 本项目由 [RunningHub](https://www.runninghub.ai/call-api?source=github) 提供支持 · 单一接口直连 400+ 主流大模型 · [免费测试](https://www.runninghub.ai/call-api?source=github)
